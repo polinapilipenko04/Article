@@ -1,0 +1,172 @@
+/* Основные стили страницы */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+/* Шапка */
+header {
+    background: #4A90E2;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+header nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Карточка статьи */
+.статья-карточка {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.статья-карточка:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.статья-карточка h3 {
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+.статья-карточка a {
+    color: #4A90E2;
+    text-decoration: none;
+}
+
+.статья-карточка a:hover {
+    text-decoration: underline;
+}
+
+/* Теги */
+.тег {
+    display: inline-block;
+    background: #E3F2FD;
+    color: #1976D2;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+/* Информация об авторе и дате */
+.инфо {
+    color: #666;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* Кнопка удалить */
+.удалить {
+    background: #F44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.удалить:hover {
+    background: #D32F2F;
+}
+
+/* Форма */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+label input,
+label textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+label textarea {
+    resize: vertical;
+}
+
+button {
+    background: #4A90E2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+button:hover {
+    background: #357ABD;
+}
+
+button.отмена {
+    background: #999;
+}
+
+button.отмена:hover {
+    background: #777;
+}
+
+/* Полная статья */
+.полная-статья {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.полная-статья h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.полная-статья p {
+    line-height: 1.6;
+    color: #444;
+    white-space: pre-wrap;
+}
+
+/* Ссылка назад */
+a.назад {
+    color: #4A90E2;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+a.назад:hover {
+    text-decoration: underline;
+}

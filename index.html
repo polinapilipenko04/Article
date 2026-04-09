@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Платформа для публикации статей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <h1>📝 Мой Блог</h1>
+        <nav>
+            <a href="#" onclick="показатьГлавную()">Главная</a>
+            <a href="#" onclick="показатьФорму()">Написать статью</a>
+        </nav>
+    </header>
+
+    <!-- Главная страница со списком статей -->
+    <main id="главная">
+        <h2>Опубликованные статьи</h2>
+        <div id="списокСтатей"></div>
+        <p id="нетСтатей" style="display:none; color:#999; text-align:center;">
+            Пока нет статей. Будьте первым — напишите статью!
+        </p>
+    </main>
+
+    <!-- Страница написания статьи -->
+    <main id="форма" style="display:none;">
+        <h2>Написать статью</h2>
+        <form id="статьяФорма" onsubmit="опубликовать(event)">
+            <label>
+                Заголовок статьи:
+                <input type="text" id="заголовок" required placeholder="Введите заголовок">
+            </label>
+            
+            <label>
+                Ваше имя:
+                <input type="text" id="автор" required placeholder="Ваше имя">
+            </label>
+            
+            <label>
+                Текст статьи:
+                <textarea id="текст" required placeholder="Напишите вашу статью здесь..." rows="10"></textarea>
+            </label>
+            
+            <label>
+                Теги (через запятую):
+                <input type="text" id="теги" placeholder="Например: JavaScript, Основы">
+            </label>
+            
+            <button type="submit">Опубликовать</button>
+            <button type="button" class="отмена" onclick="показатьГлавную()">Отмена</button>
+        </form>
+    </main>
+
+    <!-- Страница просмотра одной статьи -->
+    <main id="статья" style="display:none;">
+        <a href="#" onclick="показатьГлавную()">← Назад к списку</a>
+        <div id="текстСтатьи"></div>
+    </main>
+
+    <!-- Подключаем скрипт -->
+    <script src="script.js"></script>
+</body>
+</html>
